@@ -1,0 +1,14 @@
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025OnlineShoppingTask\21.11.2025OnlineShoppingTask\bin\Debug\net8.0\21.11.2025OnlineShoppingTask.exe
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025OnlineShoppingTask\21.11.2025OnlineShoppingTask\bin\Debug\net8.0\21.11.2025OnlineShoppingTask.deps.json
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025OnlineShoppingTask\21.11.2025OnlineShoppingTask\bin\Debug\net8.0\21.11.2025OnlineShoppingTask.runtimeconfig.json
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025OnlineShoppingTask\21.11.2025OnlineShoppingTask\bin\Debug\net8.0\21.11.2025OnlineShoppingTask.dll
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025OnlineShoppingTask\21.11.2025OnlineShoppingTask\bin\Debug\net8.0\21.11.2025OnlineShoppingTask.pdb
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025OnlineShoppingTask\21.11.2025OnlineShoppingTask\obj\Debug\net8.0\21.11.2025OnlineShoppingTask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025OnlineShoppingTask\21.11.2025OnlineShoppingTask\obj\Debug\net8.0\21.11.2025OnlineShoppingTask.AssemblyInfoInputs.cache
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025OnlineShoppingTask\21.11.2025OnlineShoppingTask\obj\Debug\net8.0\21.11.2025OnlineShoppingTask.AssemblyInfo.cs
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025OnlineShoppingTask\21.11.2025OnlineShoppingTask\obj\Debug\net8.0\21.11.2025OnlineShoppingTask.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025OnlineShoppingTask\21.11.2025OnlineShoppingTask\obj\Debug\net8.0\21.11.2025OnlineShoppingTask.dll
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025OnlineShoppingTask\21.11.2025OnlineShoppingTask\obj\Debug\net8.0\refint\21.11.2025OnlineShoppingTask.dll
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025OnlineShoppingTask\21.11.2025OnlineShoppingTask\obj\Debug\net8.0\21.11.2025OnlineShoppingTask.pdb
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025OnlineShoppingTask\21.11.2025OnlineShoppingTask\obj\Debug\net8.0\21.11.2025OnlineShoppingTask.genruntimeconfig.cache
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025OnlineShoppingTask\21.11.2025OnlineShoppingTask\obj\Debug\net8.0\ref\21.11.2025OnlineShoppingTask.dll

@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\OneDrive\\Desktop\\Code World tasks\\21.11.2025OnlineShoppingTask\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5B1BC43A-95C6-41AB-8AB2-5F89698D0655}|21.11.2025OnlineShoppingTask\\21.11.2025OnlineShoppingTask.csproj|c:\\users\\administrator\\onedrive\\desktop\\code world tasks\\21.11.2025onlineshoppingtask\\21.11.2025onlineshoppingtask\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B1BC43A-95C6-41AB-8AB2-5F89698D0655}|21.11.2025OnlineShoppingTask\\21.11.2025OnlineShoppingTask.csproj|solutionrelative:21.11.2025onlineshoppingtask\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B1BC43A-95C6-41AB-8AB2-5F89698D0655}|21.11.2025OnlineShoppingTask\\21.11.2025OnlineShoppingTask.csproj|c:\\users\\administrator\\onedrive\\desktop\\code world tasks\\21.11.2025onlineshoppingtask\\21.11.2025onlineshoppingtask\\shoppingcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B1BC43A-95C6-41AB-8AB2-5F89698D0655}|21.11.2025OnlineShoppingTask\\21.11.2025OnlineShoppingTask.csproj|solutionrelative:21.11.2025onlineshoppingtask\\shoppingcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B1BC43A-95C6-41AB-8AB2-5F89698D0655}|21.11.2025OnlineShoppingTask\\21.11.2025OnlineShoppingTask.csproj|c:\\users\\administrator\\onedrive\\desktop\\code world tasks\\21.11.2025onlineshoppingtask\\21.11.2025onlineshoppingtask\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B1BC43A-95C6-41AB-8AB2-5F89698D0655}|21.11.2025OnlineShoppingTask\\21.11.2025OnlineShoppingTask.csproj|solutionrelative:21.11.2025onlineshoppingtask\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ShoppingCard.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\OneDrive\\Desktop\\Code World tasks\\21.11.2025OnlineShoppingTask\\21.11.2025OnlineShoppingTask\\ShoppingCard.cs",
+              "RelativeDocumentMoniker": "21.11.2025OnlineShoppingTask\\ShoppingCard.cs",
+              "ToolTip": "C:\\Users\\Administrator\\OneDrive\\Desktop\\Code World tasks\\21.11.2025OnlineShoppingTask\\21.11.2025OnlineShoppingTask\\ShoppingCard.cs",
+              "RelativeToolTip": "21.11.2025OnlineShoppingTask\\ShoppingCard.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T19:11:27.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\OneDrive\\Desktop\\Code World tasks\\21.11.2025OnlineShoppingTask\\21.11.2025OnlineShoppingTask\\Product.cs",
+              "RelativeDocumentMoniker": "21.11.2025OnlineShoppingTask\\Product.cs",
+              "ToolTip": "C:\\Users\\Administrator\\OneDrive\\Desktop\\Code World tasks\\21.11.2025OnlineShoppingTask\\21.11.2025OnlineShoppingTask\\Product.cs",
+              "RelativeToolTip": "21.11.2025OnlineShoppingTask\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T19:10:07.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\OneDrive\\Desktop\\Code World tasks\\21.11.2025OnlineShoppingTask\\21.11.2025OnlineShoppingTask\\Program.cs",
+              "RelativeDocumentMoniker": "21.11.2025OnlineShoppingTask\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrator\\OneDrive\\Desktop\\Code World tasks\\21.11.2025OnlineShoppingTask\\21.11.2025OnlineShoppingTask\\Program.cs",
+              "RelativeToolTip": "21.11.2025OnlineShoppingTask\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAzwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T19:09:22.137Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
