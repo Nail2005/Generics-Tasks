@@ -1,0 +1,14 @@
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025ParticipantTask\21.11.2025ParticipantTask\bin\Debug\net8.0\21.11.2025ParticipantTask.exe
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025ParticipantTask\21.11.2025ParticipantTask\bin\Debug\net8.0\21.11.2025ParticipantTask.deps.json
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025ParticipantTask\21.11.2025ParticipantTask\bin\Debug\net8.0\21.11.2025ParticipantTask.runtimeconfig.json
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025ParticipantTask\21.11.2025ParticipantTask\bin\Debug\net8.0\21.11.2025ParticipantTask.dll
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025ParticipantTask\21.11.2025ParticipantTask\bin\Debug\net8.0\21.11.2025ParticipantTask.pdb
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025ParticipantTask\21.11.2025ParticipantTask\obj\Debug\net8.0\21.11.2025ParticipantTask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025ParticipantTask\21.11.2025ParticipantTask\obj\Debug\net8.0\21.11.2025ParticipantTask.AssemblyInfoInputs.cache
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025ParticipantTask\21.11.2025ParticipantTask\obj\Debug\net8.0\21.11.2025ParticipantTask.AssemblyInfo.cs
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025ParticipantTask\21.11.2025ParticipantTask\obj\Debug\net8.0\21.11.2025ParticipantTask.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025ParticipantTask\21.11.2025ParticipantTask\obj\Debug\net8.0\21.11.2025ParticipantTask.dll
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025ParticipantTask\21.11.2025ParticipantTask\obj\Debug\net8.0\refint\21.11.2025ParticipantTask.dll
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025ParticipantTask\21.11.2025ParticipantTask\obj\Debug\net8.0\21.11.2025ParticipantTask.pdb
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025ParticipantTask\21.11.2025ParticipantTask\obj\Debug\net8.0\21.11.2025ParticipantTask.genruntimeconfig.cache
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025ParticipantTask\21.11.2025ParticipantTask\obj\Debug\net8.0\ref\21.11.2025ParticipantTask.dll
