@@ -1,0 +1,14 @@
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025BookTask\21.11.2025BookTask\obj\Debug\net8.0\21.11.2025BookTask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025BookTask\21.11.2025BookTask\obj\Debug\net8.0\21.11.2025BookTask.AssemblyInfoInputs.cache
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025BookTask\21.11.2025BookTask\obj\Debug\net8.0\21.11.2025BookTask.AssemblyInfo.cs
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025BookTask\21.11.2025BookTask\obj\Debug\net8.0\21.11.2025BookTask.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025BookTask\21.11.2025BookTask\bin\Debug\net8.0\21.11.2025BookTask.exe
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025BookTask\21.11.2025BookTask\bin\Debug\net8.0\21.11.2025BookTask.deps.json
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025BookTask\21.11.2025BookTask\bin\Debug\net8.0\21.11.2025BookTask.runtimeconfig.json
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025BookTask\21.11.2025BookTask\bin\Debug\net8.0\21.11.2025BookTask.dll
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025BookTask\21.11.2025BookTask\bin\Debug\net8.0\21.11.2025BookTask.pdb
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025BookTask\21.11.2025BookTask\obj\Debug\net8.0\21.11.2025BookTask.dll
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025BookTask\21.11.2025BookTask\obj\Debug\net8.0\refint\21.11.2025BookTask.dll
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025BookTask\21.11.2025BookTask\obj\Debug\net8.0\21.11.2025BookTask.pdb
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025BookTask\21.11.2025BookTask\obj\Debug\net8.0\21.11.2025BookTask.genruntimeconfig.cache
+C:\Users\Administrator\OneDrive\Desktop\Code World tasks\21.11.2025BookTask\21.11.2025BookTask\obj\Debug\net8.0\ref\21.11.2025BookTask.dll
